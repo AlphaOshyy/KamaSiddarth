@@ -1,20 +1,44 @@
-# Kama Siddharth / BODHI
+# Kama Siddharth
 
-A responsive, static music and film portfolio based on the supplied electronic press kit. No package installation, server or database is required.
+A responsive, static artist and creative portfolio for Kama Siddharth, recording artist, songwriter, director, scriptwriter, actor, event planner, and co-founder of Kyan Family.
 
 ## Run locally
-Open `index.html` in a browser, or serve the directory with `python3 -m http.server 8080` and visit `http://localhost:8080`.
 
-## Hosting
-For GitHub Pages, select Settings > Pages > Deploy from a branch, then select `main` and `/ (root)`. For another static host, publish the repository root without a build step.
+Open `index.html` in a browser, or serve the repository root:
+
+```bash
+python3 -m http.server 8080
+```
+
+Then visit `http://localhost:8080`.
+
+No package installation, build step, database, authentication, or backend is required.
+
+## Files
+
+- `index.html` contains the semantic page structure and portfolio content.
+- `style.css` contains the responsive Kyan Family inspired visual system, layouts, and motion styling.
+- `script.js` contains navigation, scroll progress, reveal animations, and the YouTube video dialog.
+
+## Portfolio sections
+
+- Home and creative identity
+- Music catalogue, including NIL KATAROLU
+- Film and directing credits
+- Television series created for the LoBa YouTube channel. The series title remains unlisted until confirmed.
+- Acting, including the lead role in the LoBa channel series
+- Event planning, featuring SYKE & SMOKE
+- Kyan Family co-founder profile
+- About and contact
 
 ## Content and assets
-- Six music releases and seven visual credits from the supplied EPK.
-- Apple Music album and artist URLs and official YouTube video URLs are used where verified. Other tracks use explicitly labeled search links.
-- The featured release artwork is an original decorative typography treatment, not the official album cover. The hero uses a vinyl graphic rather than an unverified portrait.
-- The Bandanagare count is conservatively displayed as 20M+; the EPK reports 21M+ while the official video search snapshot showed approximately 20.8M.
-- Direct booking details, official press photos and technical rider were not supplied. Add approved public contact details and media before a formal launch.
-- Video and music embeds depend on third-party availability; direct links provide fallbacks.
 
-## Update
-All content, styling and JavaScript are in `index.html`. Edit the track details, film entries and contact section as needed. The print button produces a browser-printable profile, not the original EPK PDF.
+The design uses the Kyan Family black, yellow, and rust palette. Bandanagare, Bandanagare 04, and Colombo City use their existing YouTube video thumbnails. Other visual elements use original CSS and typography treatments rather than fabricated photographs.
+
+Music and film links retained from the previous portfolio are used where available. NIL KATAROLU is listed without invented release metadata. The LoBa channel is identified as the channel, not the series title.
+
+Direct booking email, phone number, official portrait photography, SYKE & SMOKE event photography, and the LoBa series title or video link were not supplied. Add approved assets and confirmed details to `index.html` when available.
+
+## Hosting
+
+For GitHub Pages, select Settings > Pages > Deploy from a branch, then choose `main` and `/ (root)`. The repository is also compatible with static hosting providers such as Vercel.
