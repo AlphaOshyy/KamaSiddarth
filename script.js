@@ -1,5 +1,6 @@
 (function () {
   "use strict";
+  root.classList.add("js");
   const root = document.documentElement;
   const progress = document.querySelector(".scroll-progress span");
   const menuButton = document.querySelector(".menu-toggle");
