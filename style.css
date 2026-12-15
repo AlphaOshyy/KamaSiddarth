@@ -188,6 +188,8 @@ button,a{-webkit-tap-highlight-color:transparent}
 .screen-story p{max-width:560px;color:#f4e7dc;font-size:13px}
 .series-title-note{color:var(--yellow);font-size:8px;margin:22px 0}
 .text-link-light{display:inline-block;color:var(--white);margin-top:5px;border-color:var(--yellow)}
+.screen-links{display:flex;flex-wrap:wrap;gap:18px 28px;margin-top:22px}
+.screen-links .text-link{margin-top:0}
 .acting-section{background:var(--coal)}
 .acting-feature{display:grid;grid-template-columns:.35fr 1.1fr .75fr;gap:4vw;align-items:start;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:35px 0}
 .acting-number{color:var(--yellow);font-size:9px}
