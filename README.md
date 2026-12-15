@@ -19,15 +19,16 @@ No package installation, build step, database, authentication, or backend is req
 - `index.html` contains the semantic page structure and portfolio content.
 - `style.css` contains the responsive Kyan Family inspired visual system, layouts, and motion styling.
 - `script.js` contains navigation, scroll progress, reveal animations, and the YouTube video dialog.
+- `.github/workflows/deploy.yml` publishes the static site to GitHub Pages on pushes to `main`.
 
 ## Portfolio sections
 
 - Home and creative identity
 - Music catalogue, including NIL KATAROLU
-- Film and directing credits
+- Film and directing credits with YouTube thumbnails
 - Television series created for the LoBa YouTube channel. The series title remains unlisted until confirmed.
 - Acting, including the lead role in the LoBa channel series
-- Event planning, featuring SYKE & SMOKE
+- Event planning, featuring SYKE & SMOKE and linked event footage
 - Kyan Family co-founder profile
 - About and contact
 
@@ -41,4 +42,4 @@ Direct booking email, phone number, official portrait photography, SYKE & SMOKE 
 
 ## Hosting
 
-For GitHub Pages, select Settings > Pages > Deploy from a branch, then choose `main` and `/ (root)`. The repository is also compatible with static hosting providers such as Vercel.
+GitHub Pages deployment uses the GitHub Actions workflow in `.github/workflows/deploy.yml`. Set the repository Pages source to GitHub Actions once if Pages is not already enabled.
